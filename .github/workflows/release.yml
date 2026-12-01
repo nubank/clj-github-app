@@ -53,7 +53,7 @@ jobs:
     - uses: actions/checkout@v7
 
     - name: Setup Clojure
-      uses: DeLaGuardo/setup-clojure@13.7
+      uses: DeLaGuardo/setup-clojure@13
       with:
         # Lein 2.13 is no longer published on Github, see https://github.com/DeLaGuardo/setup-clojure/issues/138
         lein: 2.12.0
