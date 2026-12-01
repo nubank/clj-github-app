@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-01
+### Changed
+* Upgrade dependencies
+  * cheshire from 5.13.0 to 6.2.1
+  * clj-http from 3.13.0 to 3.13.1
+  * org.clojure/core.cache from 1.1.234 to 1.2.999
+  * com.auth0/java-jwt from 4.4.0 to 4.6.2
+  * org.bouncycastle/* 1.79 to 1.87
+  * org.clojure/clojure from 1.12.0 to 1.12.7
+* Update workflows
+
 ## [0.3.0] — 2024-12-06
 ### Changed
 * Upgrade dependencies
